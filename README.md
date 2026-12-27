@@ -9,7 +9,7 @@ cd ..
 cd ..
 
 
-sudo nano /usr/local/bin/update-archive-mirror.sh
+`sudo nano /usr/local/bin/update-archive-mirror.sh`
 
 
 #!/bin/bash
